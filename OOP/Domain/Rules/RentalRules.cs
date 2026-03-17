@@ -1,9 +1,8 @@
 ﻿using OOP.Domain.Users;
-using OOP.Domain.Equipment;
 
 namespace OOP.Domain.Rules;
 
-public static class Rules
+public static class RentalRules
 {
     public static int GetRentalLimit(User user)
     {

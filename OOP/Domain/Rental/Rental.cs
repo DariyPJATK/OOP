@@ -1,5 +1,4 @@
 ﻿using OOP.Domain.Users;
-using OOP.Domain.Equipment;
 namespace OOP.Domain.Rental;
 
 public class Rental
