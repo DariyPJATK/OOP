@@ -1,4 +1,4 @@
-﻿namespace OOP;
+﻿namespace OOP.Domain.Equipment;
 
 public class Camera : Equipment
 {
